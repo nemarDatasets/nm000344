@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Castillos et al. 2023, Burst c-VEP, 100% amplitude depth: Burst c-VEP Based BCI: Optimizing stimulus design for enhanced classification with minimal calibration data and improved user experience",
-  "description": "EEG recordings from 12 healthy participants performing an offline 4-class code-modulated visual evoked potential (c-VEP) task with burst c-VEP stimulation at 100% amplitude depth. Burst sequences consist of short aperiodic flashes at 2-4 flashes per second. The dataset supports reactive brain-computer interface research on stimulus design, minimal calibration data, and user experience. Data were recorded with a 32-channel BrainProducts LiveAmp system.",
-  "methods_description": "EEG was recorded at 500 Hz with a 32-channel BrainProducts LiveAmp system (active Acticap electrodes, reference FCz). Participants focused on cued targets in a factorial design (burst vs m-sequence, 100% vs 40% amplitude depth) presented on a 60 Hz monitor with PsychoPy. Data were decoded with a CNN using 250 ms sliding windows and Pearson correlation for target selection.",
+  "description": "EEG recordings from 12 healthy participants performing an offline 4-class code-modulated visual evoked potential (c-VEP) reactive BCI task. The study compares novel burst c-VEP sequences with traditional m-sequences at 100% and 40% amplitude depth. It evaluates classification accuracy with minimal calibration data and user experience. This record contains the burst c-VEP, 100% amplitude depth condition, recorded with a 32-channel BrainProducts LiveAmp system.",
+  "methods_description": "EEG was recorded at 500 Hz with a 32-channel BrainProducts LiveAmp (Acticap active electrodes, reference FCz). Participants focused on cued targets in a factorial design that varied pattern type (burst vs m-sequence) and amplitude depth (100% vs 40%). Stimuli were shown on a 60 Hz monitor with PsychoPy. Decoding used a CNN with 250 ms sliding windows and Pearson correlation for target selection, with 1-6 calibration blocks.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "EEG"
     },
     {
-      "term": "code-modulated VEP"
+      "term": "code-modulated visual evoked potentials"
     },
     {
       "term": "Brain-Computer Interfaces",
@@ -32,13 +32,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    },
-    {
-      "term": "burst c-VEP"
+      "term": "reactive BCI"
     },
     {
       "term": "convolutional neural network"
@@ -96,17 +90,19 @@
     "eeg"
   ],
   "sizes": [
-    "350 MB (37 files)"
+    "521 MB (73 files)"
   ],
   "formats": [
-    ".bdf",
+    ".eeg",
     ".fdt",
     ".json",
     ".md",
     ".set",
     ".tsv",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "a649cdf637dc950772f2d520fca2732a26de8e929ed73620433ea7a53db39138"
+  "source_hash": "272a115350e42ad05b361693b9a39da7b7ce5b8ffc1b02cabd35dbecf39df030"
 }
